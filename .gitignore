@@ -1,0 +1,14 @@
+# Artefatos locais — releases reais sobem via GitHub Releases (Assets),
+# não são commitados no histórico git.
+*.exe
+*.blockmap
+*.dmg
+*.AppImage
+*.zip
+*.yml.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,41 +1,36 @@
-# OpenSea Emporion — Releases
+# OpenSea Emporion
 
-Canal público de distribuição e auto-update do **OpenSea Emporion**, o
-aplicativo desktop offline-first do ecossistema OpenSea ERP.
+PDV de balcão para Windows, offline-first, integrado ao OpenSea ERP.
 
-> Este repositório hospeda apenas **artefatos de release** (instaladores,
-> manifests `latest.yml`, blockmaps e changelogs). O código-fonte é
-> proprietário e mantido em repositório privado.
+## O que é
 
-## Downloads
+O OpenSea Emporion é o ponto de venda (PDV) do OpenSea ERP. Ele roda direto no computador da loja e continua funcionando mesmo sem internet: as vendas são registradas no balcão e sincronizadas com o ERP assim que a conexão volta. A impressão de cupons e comprovantes é feita pelo PrintServer, e o aplicativo se mantém atualizado sozinho.
 
-A última versão estável está sempre disponível em **[Releases][releases]**.
+## Download
 
-[releases]: https://github.com/OpenSea-ERP/OpenSea-Emporion-Releases/releases/latest
+A versão estável mais recente está sempre em **[Releases](https://github.com/OpenSea-ERP/OpenSea-Emporion-Releases/releases/latest)**.
 
-### Windows
+| Sistema | Arquivo |
+| --- | --- |
+| Windows | `OpenSea-Emporion-Setup-0.6.3.exe` |
 
-1. Baixe o instalador `OpenSea-Emporion-Setup-X.Y.Z.exe`.
-2. Execute como administrador e siga o assistente de instalação.
-3. Após a instalação, peça ao administrador da loja o código de pareamento
-   no painel web OpenSea (Vendas → PDV → Terminais).
+Para instalar: baixe o instalador, execute como administrador e siga o assistente. Depois da instalação, peça ao administrador da loja o código de pareamento no painel web do OpenSea (Vendas → PDV → Terminais).
 
-### Auto-update
+### Atualização automática
 
-A partir da versão 0.2.x, o aplicativo verifica automaticamente atualizações
-publicadas neste repositório e instala a nova versão no próximo encerramento.
-Atualizações também podem ser disparadas manualmente pelo menu da bandeja
-do sistema (`Verificar atualizações…`).
+O aplicativo verifica novas versões automaticamente e instala a atualização no próximo encerramento. Você também pode disparar a verificação manualmente pelo menu da bandeja do sistema, em **Verificar atualizações…**.
+
+## Requisitos
+
+- Windows 10 ou superior (64 bits).
+- Conta ativa no OpenSea ERP e terminal de PDV liberado pelo administrador da loja.
+- PrintServer instalado e configurado para impressão de cupons e comprovantes.
+- Conexão com a internet para o pareamento inicial e a sincronização das vendas (o uso no balcão segue funcionando offline).
 
 ## Suporte
 
-- Problemas de instalação ou pareamento: contate o suporte OpenSea pelo
-  canal contratual da sua empresa.
-- Histórico de versões: ver [CHANGELOG.md](./CHANGELOG.md).
+<!-- TODO: definir canal de suporte -->
 
-## Licença
+---
 
-O instalador distribuído neste repositório é software proprietário,
-licenciado individualmente pela OpenSea ERP. O uso está condicionado à
-aceitação dos termos apresentados durante a instalação. Ver
-[LICENSE](./LICENSE).
+Histórico de versões em [CHANGELOG.md](./CHANGELOG.md). Software proprietário — ver [LICENSE](./LICENSE).
